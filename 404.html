@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Cólera Buey</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#FFDC16">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/CB_Icono.svg">
+  <link rel="icon" href="assets/favicon/favicon.ico?v=2" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon/CB_Icono_48.png?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/CB_Icono_32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/CB_Icono_16.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/CB_Icono_180.png?v=2">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@700&display=swap">
+
+  <link rel="stylesheet" href="css/tokens.css?v=1">
+  <link rel="stylesheet" href="css/404.css?v=1">
+</head>
+<body>
+  <div class="pagina-404">
+    <header class="cabecera-404">
+      <a class="marca-404" href="./" aria-label="Cólera Buey, volver al principio">
+        <picture class="marca-404-picture">
+          <source
+            media="(min-width: 768px)"
+            srcset="assets/firma/CB_Logotipo_Negro_O_Roja.svg"
+            width="86"
+            height="70"
+          >
+          <img
+            class="marca-404-imagen"
+            src="assets/firma/CB_O_Roja.svg"
+            alt="Cólera Buey"
+            width="33"
+            height="76"
+            decoding="sync"
+          >
+        </picture>
+      </a>
+    </header>
+
+    <main class="escena-404">
+      <div class="bloque-404">
+        <div
+          class="numero-404"
+          role="img"
+          aria-label="404 — Una paloma curiosa asoma la cabeza por el cero."
+        >
+          <svg
+            class="numero-404-svg"
+            viewBox="0 0 1814 914"
+            width="1814"
+            height="914"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <defs>
+              <!-- Recorta la paloma al contorno interior inferior y derecho del cero,
+                   dejando libres la cabeza y el pico completo por delante del 0 -->
+              <clipPath id="paloma-en-cero">
+                <path d="M 0 0 H 1051 V 642 Q 1051 718 1015.5 759 Q 980 800 905 800 Q 832 800 795.5 760.5 Q 759 721 759 642 L 732 718 H 0 Z"/>
+              </clipPath>
+            </defs>
+
+            <!-- Trazos exactos de Space Grotesk 700 para 4 · 0 · 4 -->
+            <path
+              fill="#1531F3"
+              fill-rule="evenodd"
+              d="M 344 900 V 758 H 0 V 610 L 242 200 H 472 V 644 H 588 V 758 H 472 V 900 Z M 122 644 H 344 V 282 H 326 L 122 628 Z"
+            />
+            <path
+              fill="#1531F3"
+              fill-rule="evenodd"
+              d="M 905 914 Q 781 914 706 845.5 Q 631 777 631 638 V 462 Q 631 327 706 256.5 Q 781 186 905 186 Q 1030 186 1104.5 256.5 Q 1179 327 1179 462 V 638 Q 1179 777 1104.5 845.5 Q 1030 914 905 914 Z M 905 800 Q 980 800 1015.5 759 Q 1051 718 1051 642 V 456 Q 1051 379 1011.5 339.5 Q 972 300 905 300 Q 836 300 797.5 341 Q 759 382 759 456 V 642 Q 759 721 795.5 760.5 Q 832 800 905 800 Z"
+            />
+            <path
+              fill="#1531F3"
+              fill-rule="evenodd"
+              d="M 1569 900 V 758 H 1225 V 610 L 1467 200 H 1697 V 644 H 1813 V 758 H 1697 V 900 Z M 1347 644 H 1569 V 282 H 1551 L 1347 628 Z"
+            />
+
+            <!-- Paloma asomando desde adentro del 0 -->
+            <g clip-path="url(#paloma-en-cero)">
+              <image
+                class="paloma-404"
+                href="assets/imagenes/Paloma_404_760.webp"
+                x="484"
+                y="24"
+                width="768"
+                height="782"
+                preserveAspectRatio="xMidYMid meet"
+              />
+            </g>
+          </svg>
+        </div>
+
+        <h1 class="titulo-404">
+          <span class="sr-only">Error 404. </span>Acá había algo.
+        </h1>
+
+        <div class="pie-accion-404">
+          <p class="texto-404">O alguien nos contó mal la historia.</p>
+          <a class="accion-404" href="./">
+            <span>Volver al principio</span>
+            <svg class="accion-404-icono" viewBox="0 0 44 44" width="22" height="22" aria-hidden="true" focusable="false">
+              <path d="M1 20H41 M29 8L41 20 29 32" stroke="currentColor" stroke-width="2.2" fill="none"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
